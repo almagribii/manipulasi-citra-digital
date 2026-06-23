@@ -4,7 +4,7 @@ Proyek ini merupakan tugas individu untuk mata kuliah **Pengolahan Sinyal Digita
 
 ## 👤 Identitas Mahasiswa
 * **Nama:** Brucad Al Magribi
-* **NIM:** [Masukkan NIM Anda]
+* **NIM:** 452025611007
 * **Program Studi:** Teknik Informatika
 * **Universitas:** Universitas Darussalam Gontor
 
